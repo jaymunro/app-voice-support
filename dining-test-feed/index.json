@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "verifier_phrase": "hey tater",
+      "status": "prepared_bundle",
+      "model_id": "hey_tater",
+      "bundle_sha256": "443c7be4e3eb6f04a982e0f47aa9c87c277f86b78c444b488b116d5ffe232199"
+    },
+    {
+      "verifier_phrase": "abracadabra",
+      "status": "prepared_bundle",
+      "model_id": "abracadabra_v10_r1",
+      "bundle_sha256": "739fea53cd7ba63b38b1cc91faae510ac8dee8676d66c6a6fc78fbfbdbb0ea98"
+    }
+  ]
+}
